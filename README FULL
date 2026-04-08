@@ -1,0 +1,33 @@
+# 🏠 Manchester EPC Analysis (2014–2024)
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-SSMS-blue) ![Power BI](https://img.shields.io/badge/Power_BI-Dashboard-yellow) ![Records](https://img.shields.io/badge/Records-133K%2B-green) ![License](https://img.shields.io/badge/License-MIT-lightgrey)
+
+A comprehensive data engineering and visual analytics project analysing **133,000+ Energy Performance Certificates (EPCs)** for domestic properties in Manchester, England, covering the decade from 2014 to 2024.
+
+Built as part of the *Advanced SQL and Cloud Databases (LB2224)* module at General Sir John Kotelawala Defence University — Intake 41.
+
+---
+
+## 📋 Project Overview
+
+Energy Performance Certificates (EPCs) are a core component of the UK's carbon-reduction strategy. This project explores the EPC dataset for Manchester (Local Authority Code: `E08000003`) to uncover trends in residential energy efficiency, CO₂ emissions, property-type performance gaps, and geographic distribution of emissions.
+
+The full pipeline covers:
+- Raw data ingestion and cleaning in **SQL Server Management Studio (SSMS)**
+- Analytical views and stored procedures for structured querying
+- A live connection to **Power BI** with custom **DAX measures**
+- An interactive dashboard for policymakers, analysts, and energy practitioners
+
+---
+
+## 🎯 Objectives
+
+- Import and clean the raw `certificates.csv` dataset in SQL Server
+- Build SQL Views and Stored Procedures for dynamic querying
+- Connect SQL Server live to Power BI and author DAX measures
+- Deliver an interactive dashboard covering EPC distributions, CO₂ trends, and retrofit priorities
+- Generate evidence-based recommendations for policymakers, landlords, and energy providers
+
+---
+
+## 📁 Repository Structure
